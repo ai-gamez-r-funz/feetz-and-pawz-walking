@@ -1,0 +1,24 @@
+{
+  "name": "feetz-and-pawz-tools",
+  "private": true,
+  "type": "module",
+  "description": "Rebuilds vendor/ and assets/. The game itself needs no build step.",
+  "scripts": {
+    "vendor": "node build-vendor.mjs",
+    "characters": "node build-characters.mjs",
+    "trees": "node build-trees.mjs",
+    "serve": "node serve.mjs"
+  },
+  "dependencies": {
+    "@dgreenheck/ez-tree": "1.1.0",
+    "@fontsource-variable/grandstander": "^6.0.0",
+    "@fontsource/patrick-hand": "^6.0.0",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "procedural-animals": "github:majidmanzarpour/threejs-procedural-animals",
+    "sharp": "^0.35.6",
+    "three": "0.186.0"
+  }
+}

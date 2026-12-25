@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Feetz &amp; Pawz Go Walking</title>
+<meta name="description" content="A gentle walking game: Feetz, a shiba called Pawz, a valley full of animals, and a Professor with a suspiciously big mustache.">
+<meta name="theme-color" content="#2f5134">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><g fill='%23d9622b'><ellipse cx='16' cy='21' rx='8' ry='7'/><ellipse cx='6' cy='14' rx='3' ry='4'/><ellipse cx='12.500' cy='8' rx='3' ry='4.500'/><ellipse cx='20' cy='8' rx='3' ry='4.500'/><ellipse cx='26' cy='14' rx='3' ry='4'/></g></svg>">
+<link rel="preload" href="assets/fonts/grandstander.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/","procedural-animals":"./vendor/animals/procedural-animals.js"}}</script>
+</head>
+<body>
+<canvas id="view" aria-label="The valley"></canvas>
+<div id="bars"></div>
+<div id="hud" hidden>
+  <div id="goal"><span id="goal-text"></span><span id="goal-dist"></span></div>
+  <div id="pin"><i></i></div>
+  <div id="trust" hidden><div class="t-row"><span id="t-word">Wary</span></div><div class="t-track"><b id="t-fill"></b></div></div>
+  <button id="prompt" hidden><kbd>E</kbd><span></span></button>
+  <div id="hint" role="status"></div>
+  <div id="tools"><button id="b-journal"><span>Journal</span><kbd>J</kbd></button><button id="b-menu" aria-label="Menu"><span>Menu</span><kbd>Esc</kbd></button></div>
+  <div id="touch"><button data-a="pawz">Pawz</button><button data-a="throw">Throw</button><button data-a="sneak">Tiptoe</button><button data-a="jump">Jump</button></div>
+  <div id="joy"><i></i></div>
+</div>
+<div id="bubbles"></div>
+<div id="talk" hidden><img id="talk-face" alt=""><div><b id="talk-who"></b><p id="talk-text"></p></div><span id="talk-next">next</span></div>
+<section id="journal" hidden aria-label="Journal"></section>
+<section id="menu" hidden aria-label="Menu"></section>
+<section id="title">
+  <div class="t-in">
+    <h1><span>Feetz</span> <em>&amp;</em> <span>Pawz</span><small>go walking</small></h1>
+    <p id="load">Lacing up boots</p>
+    <div id="start" hidden></div>
+  </div>
+</section>
+<noscript>This walk needs JavaScript.</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
