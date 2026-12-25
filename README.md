@@ -51,3 +51,7 @@ Feetz and the Professor share a skeleton, so every clip on one plays on the othe
 - Feetz, Pawz and the Professor were made with [Meshy](https://www.meshy.ai)
 
 Licence texts sit beside each library and font.
+
+## Licence
+
+The code is [MIT](LICENSE): use it, change it, learn from it. Feetz, Pawz, the Professor and their story are [not included](LICENSE-CHARACTERS.md) and all rights are reserved. Third-party parts keep their own licences, as listed above.
